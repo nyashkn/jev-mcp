@@ -61,5 +61,6 @@ Twelve tools built on TypeSafe's Jev. They return typed judgments and probabilit
 ## See also
 
 - [`reference/tools.md`](reference/tools.md) — per-tool arguments, output shapes, verdict enums, defaults, limits, failure modes, and the classification-catalog checklist. Read a tool's block before first use.
+- [`reference/corpus-scale.md`](reference/corpus-scale.md) — running the same questions over hundreds or thousands of items: batching, two judges, wording tests, agree-or-flag counts, soft spend caps.
 - The package README — server setup, provider configuration, and how to copy this skill into your client.
 - Need the judgments to drive a real browser instead? [Jev Browser](https://github.com/jkudish/jev-browser) (`@jkudish/jev-browser`) exposes `jev_navigate` and ships its own skill.
